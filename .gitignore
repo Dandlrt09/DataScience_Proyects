@@ -1,0 +1,29 @@
+# --- Datasets y archivos pesados ---
+*.csv
+*.xlsx
+*.zip
+*.json
+*.sql
+*.sqlite
+
+# --- Entornos Virtuales (lo que pesaba 14k archivos) ---
+venv/
+env/
+.env
+bin/
+lib/
+include/
+share/
+
+# --- Jupyter Notebooks (archivos temporales) ---
+.ipynb_checkpoints/
+checkpoint_*.ipynb
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
