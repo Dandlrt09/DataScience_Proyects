@@ -800,3 +800,11 @@ Increase the number of iterations (max_iter) or scale the data as shown in:
 2026-02-02 11:01:22,474:INFO:_display_container: 2
 2026-02-02 11:01:22,475:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
 2026-02-02 11:01:22,475:INFO:compare_models() successfully completed......................................
+2026-02-02 16:10:57,845:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:10:57,845:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:10:57,845:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:10:57,845:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.

@@ -1092,3 +1092,1715 @@ Alternately, you can install this by running `pip install pycaret[models]`
 2026-01-30 16:31:17,624:INFO:Scoring test/hold-out set
 2026-01-30 16:31:17,760:INFO:Visual Rendered Successfully
 2026-01-30 16:31:17,833:INFO:plot_model() successfully completed......................................
+2026-02-02 16:13:49,446:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:13:49,446:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:13:49,446:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:13:49,446:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:13:55,757:INFO:PyCaret ClassificationExperiment
+2026-02-02 16:13:55,757:INFO:Logging name: clf-default-name
+2026-02-02 16:13:55,757:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2026-02-02 16:13:55,758:INFO:version 3.3.2
+2026-02-02 16:13:55,758:INFO:Initializing setup()
+2026-02-02 16:13:55,758:INFO:self.USI: f257
+2026-02-02 16:13:55,758:INFO:self._variable_keys: {'log_plots_param', '_ml_usecase', 'seed', 'pipeline', 'gpu_n_jobs_param', 'y', 'data', 'is_multiclass', 'y_train', 'memory', 'target_param', 'idx', 'n_jobs_param', 'X_train', 'y_test', 'fold_shuffle_param', 'html_param', 'fold_generator', 'logging_param', 'exp_id', 'exp_name_log', 'fix_imbalance', 'USI', 'fold_groups_param', 'X_test', 'gpu_param', '_available_plots', 'X'}
+2026-02-02 16:13:55,758:INFO:Checking environment
+2026-02-02 16:13:55,758:INFO:python_version: 3.10.6
+2026-02-02 16:13:55,758:INFO:python_build: ('tags/v3.10.6:9c7b4bd', 'Aug  1 2022 21:53:49')
+2026-02-02 16:13:55,758:INFO:machine: AMD64
+2026-02-02 16:13:55,758:INFO:platform: Windows-10-10.0.26200-SP0
+2026-02-02 16:13:55,759:INFO:Memory: svmem(total=16891633664, available=3560837120, percent=78.9, used=13330796544, free=3560837120)
+2026-02-02 16:13:55,759:INFO:Physical Core: 8
+2026-02-02 16:13:55,759:INFO:Logical Core: 12
+2026-02-02 16:13:55,759:INFO:Checking libraries
+2026-02-02 16:13:55,759:INFO:System:
+2026-02-02 16:13:55,759:INFO:    python: 3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]
+2026-02-02 16:13:55,759:INFO:executable: c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\Scripts\python.exe
+2026-02-02 16:13:55,759:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-02-02 16:13:55,759:INFO:PyCaret required dependencies:
+2026-02-02 16:13:55,870:INFO:                 pip: 22.2.1
+2026-02-02 16:13:55,870:INFO:          setuptools: 63.2.0
+2026-02-02 16:13:55,870:INFO:             pycaret: 3.3.2
+2026-02-02 16:13:55,870:INFO:             IPython: 8.38.0
+2026-02-02 16:13:55,870:INFO:          ipywidgets: 8.1.8
+2026-02-02 16:13:55,870:INFO:                tqdm: 4.67.1
+2026-02-02 16:13:55,870:INFO:               numpy: 1.26.4
+2026-02-02 16:13:55,870:INFO:              pandas: 2.1.4
+2026-02-02 16:13:55,870:INFO:              jinja2: 3.1.6
+2026-02-02 16:13:55,870:INFO:               scipy: 1.11.4
+2026-02-02 16:13:55,870:INFO:              joblib: 1.3.2
+2026-02-02 16:13:55,870:INFO:             sklearn: 1.4.2
+2026-02-02 16:13:55,870:INFO:                pyod: 2.0.6
+2026-02-02 16:13:55,870:INFO:            imblearn: 0.14.1
+2026-02-02 16:13:55,870:INFO:   category_encoders: 2.7.0
+2026-02-02 16:13:55,870:INFO:            lightgbm: 4.6.0
+2026-02-02 16:13:55,870:INFO:               numba: 0.63.1
+2026-02-02 16:13:55,870:INFO:            requests: 2.32.5
+2026-02-02 16:13:55,870:INFO:          matplotlib: 3.7.5
+2026-02-02 16:13:55,870:INFO:          scikitplot: 0.3.7
+2026-02-02 16:13:55,870:INFO:         yellowbrick: 1.5
+2026-02-02 16:13:55,870:INFO:              plotly: 6.5.2
+2026-02-02 16:13:55,870:INFO:    plotly-resampler: Not installed
+2026-02-02 16:13:55,870:INFO:             kaleido: 1.2.0
+2026-02-02 16:13:55,870:INFO:           schemdraw: 0.15
+2026-02-02 16:13:55,870:INFO:         statsmodels: 0.14.6
+2026-02-02 16:13:55,870:INFO:              sktime: 0.26.0
+2026-02-02 16:13:55,870:INFO:               tbats: 1.1.3
+2026-02-02 16:13:55,870:INFO:            pmdarima: 2.0.4
+2026-02-02 16:13:55,870:INFO:              psutil: 7.2.2
+2026-02-02 16:13:55,870:INFO:          markupsafe: 3.0.3
+2026-02-02 16:13:55,870:INFO:             pickle5: Not installed
+2026-02-02 16:13:55,870:INFO:         cloudpickle: 3.1.2
+2026-02-02 16:13:55,870:INFO:         deprecation: 2.1.0
+2026-02-02 16:13:55,870:INFO:              xxhash: 3.6.0
+2026-02-02 16:13:55,870:INFO:           wurlitzer: Not installed
+2026-02-02 16:13:55,870:INFO:PyCaret optional dependencies:
+2026-02-02 16:13:55,878:INFO:                shap: Not installed
+2026-02-02 16:13:55,878:INFO:           interpret: Not installed
+2026-02-02 16:13:55,878:INFO:                umap: Not installed
+2026-02-02 16:13:55,878:INFO:     ydata_profiling: Not installed
+2026-02-02 16:13:55,878:INFO:  explainerdashboard: Not installed
+2026-02-02 16:13:55,879:INFO:             autoviz: Not installed
+2026-02-02 16:13:55,879:INFO:           fairlearn: Not installed
+2026-02-02 16:13:55,879:INFO:          deepchecks: Not installed
+2026-02-02 16:13:55,879:INFO:             xgboost: Not installed
+2026-02-02 16:13:55,879:INFO:            catboost: Not installed
+2026-02-02 16:13:55,879:INFO:              kmodes: Not installed
+2026-02-02 16:13:55,879:INFO:             mlxtend: Not installed
+2026-02-02 16:13:55,879:INFO:       statsforecast: Not installed
+2026-02-02 16:13:55,879:INFO:        tune_sklearn: Not installed
+2026-02-02 16:13:55,879:INFO:                 ray: Not installed
+2026-02-02 16:13:55,879:INFO:            hyperopt: Not installed
+2026-02-02 16:13:55,879:INFO:              optuna: Not installed
+2026-02-02 16:13:55,879:INFO:               skopt: Not installed
+2026-02-02 16:13:55,879:INFO:              mlflow: Not installed
+2026-02-02 16:13:55,879:INFO:              gradio: Not installed
+2026-02-02 16:13:55,879:INFO:             fastapi: Not installed
+2026-02-02 16:13:55,879:INFO:             uvicorn: Not installed
+2026-02-02 16:13:55,879:INFO:              m2cgen: Not installed
+2026-02-02 16:13:55,879:INFO:           evidently: Not installed
+2026-02-02 16:13:55,879:INFO:               fugue: Not installed
+2026-02-02 16:13:55,879:INFO:           streamlit: Not installed
+2026-02-02 16:13:55,879:INFO:             prophet: Not installed
+2026-02-02 16:13:55,879:INFO:None
+2026-02-02 16:13:55,879:INFO:Set up data.
+2026-02-02 16:13:55,886:INFO:Set up folding strategy.
+2026-02-02 16:13:55,886:INFO:Set up train/test split.
+2026-02-02 16:13:55,920:INFO:Set up index.
+2026-02-02 16:13:55,920:INFO:Assigning column types.
+2026-02-02 16:13:55,920:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2026-02-02 16:13:55,953:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-02-02 16:13:55,960:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2026-02-02 16:13:55,988:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:55,988:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,020:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-02-02 16:13:56,020:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2026-02-02 16:13:56,048:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,048:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,048:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2026-02-02 16:13:56,083:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2026-02-02 16:13:56,106:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,106:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,137:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2026-02-02 16:13:56,160:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,160:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,160:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2026-02-02 16:13:56,210:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,217:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,269:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,269:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,269:INFO:Preparing preprocessing pipeline...
+2026-02-02 16:13:56,269:INFO:Set up simple imputation.
+2026-02-02 16:13:56,278:INFO:Set up encoding of ordinal features.
+2026-02-02 16:13:56,278:INFO:Set up encoding of categorical features.
+2026-02-02 16:13:56,366:INFO:Finished creating preprocessing pipeline.
+2026-02-02 16:13:56,378:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\Danieldlrt09\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['Pclass', 'Age', 'SibSp', 'Parch',
+                                             'Fare'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                ('categorical_imputer...
+                                                               mapping=[{'col': 'Sex',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': female    0
+male      1
+NaN      -1
+dtype: int64}],
+                                                               return_df=True,
+                                                               verbose=0))),
+                ('onehot_encoding',
+                 TransformerWrapper(exclude=None, include=['Embarked'],
+                                    transformer=OneHotEncoder(cols=['Embarked'],
+                                                              drop_invariant=False,
+                                                              handle_missing='return_nan',
+                                                              handle_unknown='value',
+                                                              return_df=True,
+                                                              use_cat_names=True,
+                                                              verbose=0)))],
+         verbose=False)
+2026-02-02 16:13:56,378:INFO:Creating final display dataframe.
+2026-02-02 16:13:56,549:INFO:Setup _display_container:                     Description             Value
+0                    Session id               321
+1                        Target          Survived
+2                   Target type            Binary
+3           Original data shape          (891, 8)
+4        Transformed data shape         (891, 10)
+5   Transformed train set shape         (623, 10)
+6    Transformed test set shape         (268, 10)
+7              Numeric features                 5
+8          Categorical features                 2
+9      Rows with missing values             20.1%
+10                   Preprocess              True
+11              Imputation type            simple
+12           Numeric imputation              mean
+13       Categorical imputation              mode
+14     Maximum one-hot encoding                25
+15              Encoding method              None
+16               Fold Generator   StratifiedKFold
+17                  Fold Number                 3
+18                     CPU Jobs                -1
+19                      Use GPU             False
+20               Log Experiment             False
+21              Experiment Name  clf-default-name
+22                          USI              f257
+2026-02-02 16:13:56,614:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,614:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,676:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,676:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:13:56,677:INFO:setup() successfully completed in 0.93s...............
+2026-02-02 16:13:56,694:INFO:Initializing create_model()
+2026-02-02 16:13:56,695:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=nb, fold=3, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:13:56,695:INFO:Checking exceptions
+2026-02-02 16:13:56,718:INFO:Importing libraries
+2026-02-02 16:13:56,719:INFO:Copying training dataset
+2026-02-02 16:13:56,725:INFO:Defining folds
+2026-02-02 16:13:56,725:INFO:Declaring metric variables
+2026-02-02 16:13:56,731:INFO:Importing untrained model
+2026-02-02 16:13:56,737:INFO:Naive Bayes Imported successfully
+2026-02-02 16:13:56,749:INFO:Starting cross validation
+2026-02-02 16:13:56,752:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:01,970:INFO:Calculating mean and std
+2026-02-02 16:14:01,973:INFO:Creating metrics dataframe
+2026-02-02 16:14:01,983:INFO:Finalizing model
+2026-02-02 16:14:02,045:INFO:Uploading results into container
+2026-02-02 16:14:02,046:INFO:Uploading model into container now
+2026-02-02 16:14:02,054:INFO:_master_model_container: 1
+2026-02-02 16:14:02,054:INFO:_display_container: 2
+2026-02-02 16:14:02,054:INFO:GaussianNB(priors=None, var_smoothing=1e-09)
+2026-02-02 16:14:02,057:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:02,177:INFO:Initializing compare_models()
+2026-02-02 16:14:02,177:INFO:compare_models(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, include=None, fold=None, round=4, cross_validation=True, sort=AUC, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'AUC', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'probability_threshold': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.classification.oop.ClassificationExperiment'>}, exclude=None)
+2026-02-02 16:14:02,183:INFO:Checking exceptions
+2026-02-02 16:14:02,191:INFO:Preparing display monitor
+2026-02-02 16:14:02,238:INFO:Initializing Logistic Regression
+2026-02-02 16:14:02,238:INFO:Total runtime is 0.0 minutes
+2026-02-02 16:14:02,242:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:02,243:INFO:Initializing create_model()
+2026-02-02 16:14:02,243:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=lr, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:02,243:INFO:Checking exceptions
+2026-02-02 16:14:02,243:INFO:Importing libraries
+2026-02-02 16:14:02,243:INFO:Copying training dataset
+2026-02-02 16:14:02,252:INFO:Defining folds
+2026-02-02 16:14:02,252:INFO:Declaring metric variables
+2026-02-02 16:14:02,257:INFO:Importing untrained model
+2026-02-02 16:14:02,261:INFO:Logistic Regression Imported successfully
+2026-02-02 16:14:02,272:INFO:Starting cross validation
+2026-02-02 16:14:02,274:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:06,200:INFO:Calculating mean and std
+2026-02-02 16:14:06,202:INFO:Creating metrics dataframe
+2026-02-02 16:14:06,206:INFO:Uploading results into container
+2026-02-02 16:14:06,208:INFO:Uploading model into container now
+2026-02-02 16:14:06,209:INFO:_master_model_container: 2
+2026-02-02 16:14:06,209:INFO:_display_container: 3
+2026-02-02 16:14:06,209:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=321, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2026-02-02 16:14:06,209:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:06,307:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:06,307:INFO:Creating metrics dataframe
+2026-02-02 16:14:06,312:INFO:Initializing K Neighbors Classifier
+2026-02-02 16:14:06,312:INFO:Total runtime is 0.0679120659828186 minutes
+2026-02-02 16:14:06,317:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:06,323:INFO:Initializing create_model()
+2026-02-02 16:14:06,323:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=knn, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:06,323:INFO:Checking exceptions
+2026-02-02 16:14:06,323:INFO:Importing libraries
+2026-02-02 16:14:06,323:INFO:Copying training dataset
+2026-02-02 16:14:06,331:INFO:Defining folds
+2026-02-02 16:14:06,331:INFO:Declaring metric variables
+2026-02-02 16:14:06,340:INFO:Importing untrained model
+2026-02-02 16:14:06,347:INFO:K Neighbors Classifier Imported successfully
+2026-02-02 16:14:06,361:INFO:Starting cross validation
+2026-02-02 16:14:06,363:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:10,735:INFO:Calculating mean and std
+2026-02-02 16:14:10,739:INFO:Creating metrics dataframe
+2026-02-02 16:14:10,743:INFO:Uploading results into container
+2026-02-02 16:14:10,745:INFO:Uploading model into container now
+2026-02-02 16:14:10,745:INFO:_master_model_container: 3
+2026-02-02 16:14:10,745:INFO:_display_container: 3
+2026-02-02 16:14:10,747:INFO:KNeighborsClassifier(algorithm='auto', leaf_size=30, metric='minkowski',
+                     metric_params=None, n_jobs=-1, n_neighbors=5, p=2,
+                     weights='uniform')
+2026-02-02 16:14:10,747:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:10,859:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:10,859:INFO:Creating metrics dataframe
+2026-02-02 16:14:10,868:INFO:Initializing Naive Bayes
+2026-02-02 16:14:10,868:INFO:Total runtime is 0.14383909304936726 minutes
+2026-02-02 16:14:10,877:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:10,877:INFO:Initializing create_model()
+2026-02-02 16:14:10,877:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=nb, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:10,877:INFO:Checking exceptions
+2026-02-02 16:14:10,877:INFO:Importing libraries
+2026-02-02 16:14:10,877:INFO:Copying training dataset
+2026-02-02 16:14:10,883:INFO:Defining folds
+2026-02-02 16:14:10,883:INFO:Declaring metric variables
+2026-02-02 16:14:10,889:INFO:Importing untrained model
+2026-02-02 16:14:10,896:INFO:Naive Bayes Imported successfully
+2026-02-02 16:14:10,910:INFO:Starting cross validation
+2026-02-02 16:14:10,911:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:15,251:INFO:Calculating mean and std
+2026-02-02 16:14:15,253:INFO:Creating metrics dataframe
+2026-02-02 16:14:15,257:INFO:Uploading results into container
+2026-02-02 16:14:15,259:INFO:Uploading model into container now
+2026-02-02 16:14:15,260:INFO:_master_model_container: 4
+2026-02-02 16:14:15,260:INFO:_display_container: 3
+2026-02-02 16:14:15,260:INFO:GaussianNB(priors=None, var_smoothing=1e-09)
+2026-02-02 16:14:15,260:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:15,360:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:15,360:INFO:Creating metrics dataframe
+2026-02-02 16:14:15,367:INFO:Initializing Decision Tree Classifier
+2026-02-02 16:14:15,368:INFO:Total runtime is 0.2188385844230652 minutes
+2026-02-02 16:14:15,371:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:15,371:INFO:Initializing create_model()
+2026-02-02 16:14:15,371:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=dt, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:15,371:INFO:Checking exceptions
+2026-02-02 16:14:15,371:INFO:Importing libraries
+2026-02-02 16:14:15,371:INFO:Copying training dataset
+2026-02-02 16:14:15,380:INFO:Defining folds
+2026-02-02 16:14:15,381:INFO:Declaring metric variables
+2026-02-02 16:14:15,385:INFO:Importing untrained model
+2026-02-02 16:14:15,388:INFO:Decision Tree Classifier Imported successfully
+2026-02-02 16:14:15,402:INFO:Starting cross validation
+2026-02-02 16:14:15,404:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:15,534:INFO:Calculating mean and std
+2026-02-02 16:14:15,535:INFO:Creating metrics dataframe
+2026-02-02 16:14:15,538:INFO:Uploading results into container
+2026-02-02 16:14:15,539:INFO:Uploading model into container now
+2026-02-02 16:14:15,540:INFO:_master_model_container: 5
+2026-02-02 16:14:15,540:INFO:_display_container: 3
+2026-02-02 16:14:15,541:INFO:DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       monotonic_cst=None, random_state=321, splitter='best')
+2026-02-02 16:14:15,541:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:15,626:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:15,626:INFO:Creating metrics dataframe
+2026-02-02 16:14:15,638:INFO:Initializing SVM - Linear Kernel
+2026-02-02 16:14:15,638:INFO:Total runtime is 0.2233388900756836 minutes
+2026-02-02 16:14:15,643:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:15,643:INFO:Initializing create_model()
+2026-02-02 16:14:15,643:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=svm, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:15,643:INFO:Checking exceptions
+2026-02-02 16:14:15,643:INFO:Importing libraries
+2026-02-02 16:14:15,643:INFO:Copying training dataset
+2026-02-02 16:14:15,648:INFO:Defining folds
+2026-02-02 16:14:15,650:INFO:Declaring metric variables
+2026-02-02 16:14:15,655:INFO:Importing untrained model
+2026-02-02 16:14:15,661:INFO:SVM - Linear Kernel Imported successfully
+2026-02-02 16:14:15,669:INFO:Starting cross validation
+2026-02-02 16:14:15,672:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:15,792:INFO:Calculating mean and std
+2026-02-02 16:14:15,794:INFO:Creating metrics dataframe
+2026-02-02 16:14:15,796:INFO:Uploading results into container
+2026-02-02 16:14:15,796:INFO:Uploading model into container now
+2026-02-02 16:14:15,798:INFO:_master_model_container: 6
+2026-02-02 16:14:15,798:INFO:_display_container: 3
+2026-02-02 16:14:15,799:INFO:SGDClassifier(alpha=0.0001, average=False, class_weight=None,
+              early_stopping=False, epsilon=0.1, eta0=0.001, fit_intercept=True,
+              l1_ratio=0.15, learning_rate='optimal', loss='hinge',
+              max_iter=1000, n_iter_no_change=5, n_jobs=-1, penalty='l2',
+              power_t=0.5, random_state=321, shuffle=True, tol=0.001,
+              validation_fraction=0.1, verbose=0, warm_start=False)
+2026-02-02 16:14:15,799:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:15,887:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:15,887:INFO:Creating metrics dataframe
+2026-02-02 16:14:15,899:INFO:Initializing Ridge Classifier
+2026-02-02 16:14:15,900:INFO:Total runtime is 0.22770621776580813 minutes
+2026-02-02 16:14:15,903:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:15,904:INFO:Initializing create_model()
+2026-02-02 16:14:15,904:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=ridge, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:15,904:INFO:Checking exceptions
+2026-02-02 16:14:15,904:INFO:Importing libraries
+2026-02-02 16:14:15,905:INFO:Copying training dataset
+2026-02-02 16:14:15,908:INFO:Defining folds
+2026-02-02 16:14:15,908:INFO:Declaring metric variables
+2026-02-02 16:14:15,918:INFO:Importing untrained model
+2026-02-02 16:14:15,925:INFO:Ridge Classifier Imported successfully
+2026-02-02 16:14:15,936:INFO:Starting cross validation
+2026-02-02 16:14:15,937:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:16,100:INFO:Calculating mean and std
+2026-02-02 16:14:16,101:INFO:Creating metrics dataframe
+2026-02-02 16:14:16,104:INFO:Uploading results into container
+2026-02-02 16:14:16,106:INFO:Uploading model into container now
+2026-02-02 16:14:16,106:INFO:_master_model_container: 7
+2026-02-02 16:14:16,106:INFO:_display_container: 3
+2026-02-02 16:14:16,108:INFO:RidgeClassifier(alpha=1.0, class_weight=None, copy_X=True, fit_intercept=True,
+                max_iter=None, positive=False, random_state=321, solver='auto',
+                tol=0.0001)
+2026-02-02 16:14:16,108:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:16,207:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:16,207:INFO:Creating metrics dataframe
+2026-02-02 16:14:16,220:INFO:Initializing Random Forest Classifier
+2026-02-02 16:14:16,220:INFO:Total runtime is 0.23304697672526045 minutes
+2026-02-02 16:14:16,225:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:16,225:INFO:Initializing create_model()
+2026-02-02 16:14:16,225:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=rf, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:16,225:INFO:Checking exceptions
+2026-02-02 16:14:16,225:INFO:Importing libraries
+2026-02-02 16:14:16,225:INFO:Copying training dataset
+2026-02-02 16:14:16,233:INFO:Defining folds
+2026-02-02 16:14:16,233:INFO:Declaring metric variables
+2026-02-02 16:14:16,238:INFO:Importing untrained model
+2026-02-02 16:14:16,245:INFO:Random Forest Classifier Imported successfully
+2026-02-02 16:14:16,255:INFO:Starting cross validation
+2026-02-02 16:14:16,257:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:16,724:INFO:Calculating mean and std
+2026-02-02 16:14:16,726:INFO:Creating metrics dataframe
+2026-02-02 16:14:16,727:INFO:Uploading results into container
+2026-02-02 16:14:16,727:INFO:Uploading model into container now
+2026-02-02 16:14:16,727:INFO:_master_model_container: 8
+2026-02-02 16:14:16,727:INFO:_display_container: 3
+2026-02-02 16:14:16,732:INFO:RandomForestClassifier(bootstrap=True, ccp_alpha=0.0, class_weight=None,
+                       criterion='gini', max_depth=None, max_features='sqrt',
+                       max_leaf_nodes=None, max_samples=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       monotonic_cst=None, n_estimators=100, n_jobs=-1,
+                       oob_score=False, random_state=321, verbose=0,
+                       warm_start=False)
+2026-02-02 16:14:16,732:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:16,817:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:16,817:INFO:Creating metrics dataframe
+2026-02-02 16:14:16,827:INFO:Initializing Quadratic Discriminant Analysis
+2026-02-02 16:14:16,827:INFO:Total runtime is 0.24316596984863284 minutes
+2026-02-02 16:14:16,835:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:16,836:INFO:Initializing create_model()
+2026-02-02 16:14:16,836:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=qda, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:16,836:INFO:Checking exceptions
+2026-02-02 16:14:16,836:INFO:Importing libraries
+2026-02-02 16:14:16,836:INFO:Copying training dataset
+2026-02-02 16:14:16,842:INFO:Defining folds
+2026-02-02 16:14:16,842:INFO:Declaring metric variables
+2026-02-02 16:14:16,850:INFO:Importing untrained model
+2026-02-02 16:14:16,859:INFO:Quadratic Discriminant Analysis Imported successfully
+2026-02-02 16:14:16,871:INFO:Starting cross validation
+2026-02-02 16:14:16,874:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:16,986:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-02-02 16:14:17,056:INFO:Calculating mean and std
+2026-02-02 16:14:17,057:INFO:Creating metrics dataframe
+2026-02-02 16:14:17,059:INFO:Uploading results into container
+2026-02-02 16:14:17,060:INFO:Uploading model into container now
+2026-02-02 16:14:17,060:INFO:_master_model_container: 9
+2026-02-02 16:14:17,061:INFO:_display_container: 3
+2026-02-02 16:14:17,061:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001)
+2026-02-02 16:14:17,061:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:17,161:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:17,161:INFO:Creating metrics dataframe
+2026-02-02 16:14:17,167:INFO:Initializing Ada Boost Classifier
+2026-02-02 16:14:17,172:INFO:Total runtime is 0.24889942010243737 minutes
+2026-02-02 16:14:17,175:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:17,175:INFO:Initializing create_model()
+2026-02-02 16:14:17,177:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=ada, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:17,177:INFO:Checking exceptions
+2026-02-02 16:14:17,177:INFO:Importing libraries
+2026-02-02 16:14:17,177:INFO:Copying training dataset
+2026-02-02 16:14:17,181:INFO:Defining folds
+2026-02-02 16:14:17,181:INFO:Declaring metric variables
+2026-02-02 16:14:17,189:INFO:Importing untrained model
+2026-02-02 16:14:17,195:INFO:Ada Boost Classifier Imported successfully
+2026-02-02 16:14:17,208:INFO:Starting cross validation
+2026-02-02 16:14:17,210:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:17,309:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-02-02 16:14:17,309:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-02-02 16:14:17,497:INFO:Calculating mean and std
+2026-02-02 16:14:17,499:INFO:Creating metrics dataframe
+2026-02-02 16:14:17,501:INFO:Uploading results into container
+2026-02-02 16:14:17,502:INFO:Uploading model into container now
+2026-02-02 16:14:17,502:INFO:_master_model_container: 10
+2026-02-02 16:14:17,504:INFO:_display_container: 3
+2026-02-02 16:14:17,504:INFO:AdaBoostClassifier(algorithm='SAMME.R', estimator=None, learning_rate=1.0,
+                   n_estimators=50, random_state=321)
+2026-02-02 16:14:17,506:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:17,593:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:17,593:INFO:Creating metrics dataframe
+2026-02-02 16:14:17,601:INFO:Initializing Gradient Boosting Classifier
+2026-02-02 16:14:17,602:INFO:Total runtime is 0.25607728560765586 minutes
+2026-02-02 16:14:17,606:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:17,606:INFO:Initializing create_model()
+2026-02-02 16:14:17,606:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=gbc, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:17,607:INFO:Checking exceptions
+2026-02-02 16:14:17,607:INFO:Importing libraries
+2026-02-02 16:14:17,607:INFO:Copying training dataset
+2026-02-02 16:14:17,611:INFO:Defining folds
+2026-02-02 16:14:17,611:INFO:Declaring metric variables
+2026-02-02 16:14:17,617:INFO:Importing untrained model
+2026-02-02 16:14:17,624:INFO:Gradient Boosting Classifier Imported successfully
+2026-02-02 16:14:17,636:INFO:Starting cross validation
+2026-02-02 16:14:17,638:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:17,929:INFO:Calculating mean and std
+2026-02-02 16:14:17,930:INFO:Creating metrics dataframe
+2026-02-02 16:14:17,935:INFO:Uploading results into container
+2026-02-02 16:14:17,936:INFO:Uploading model into container now
+2026-02-02 16:14:17,938:INFO:_master_model_container: 11
+2026-02-02 16:14:17,938:INFO:_display_container: 3
+2026-02-02 16:14:17,938:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:14:17,939:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:18,030:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:18,030:INFO:Creating metrics dataframe
+2026-02-02 16:14:18,041:INFO:Initializing Linear Discriminant Analysis
+2026-02-02 16:14:18,041:INFO:Total runtime is 0.26339826981226605 minutes
+2026-02-02 16:14:18,047:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:18,047:INFO:Initializing create_model()
+2026-02-02 16:14:18,048:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=lda, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:18,048:INFO:Checking exceptions
+2026-02-02 16:14:18,048:INFO:Importing libraries
+2026-02-02 16:14:18,048:INFO:Copying training dataset
+2026-02-02 16:14:18,052:INFO:Defining folds
+2026-02-02 16:14:18,052:INFO:Declaring metric variables
+2026-02-02 16:14:18,057:INFO:Importing untrained model
+2026-02-02 16:14:18,064:INFO:Linear Discriminant Analysis Imported successfully
+2026-02-02 16:14:18,076:INFO:Starting cross validation
+2026-02-02 16:14:18,078:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:18,229:INFO:Calculating mean and std
+2026-02-02 16:14:18,230:INFO:Creating metrics dataframe
+2026-02-02 16:14:18,235:INFO:Uploading results into container
+2026-02-02 16:14:18,235:INFO:Uploading model into container now
+2026-02-02 16:14:18,235:INFO:_master_model_container: 12
+2026-02-02 16:14:18,237:INFO:_display_container: 3
+2026-02-02 16:14:18,237:INFO:LinearDiscriminantAnalysis(covariance_estimator=None, n_components=None,
+                           priors=None, shrinkage=None, solver='svd',
+                           store_covariance=False, tol=0.0001)
+2026-02-02 16:14:18,237:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:18,320:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:18,321:INFO:Creating metrics dataframe
+2026-02-02 16:14:18,336:INFO:Initializing Extra Trees Classifier
+2026-02-02 16:14:18,336:INFO:Total runtime is 0.2683052976926168 minutes
+2026-02-02 16:14:18,340:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:18,341:INFO:Initializing create_model()
+2026-02-02 16:14:18,341:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=et, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:18,341:INFO:Checking exceptions
+2026-02-02 16:14:18,341:INFO:Importing libraries
+2026-02-02 16:14:18,342:INFO:Copying training dataset
+2026-02-02 16:14:18,348:INFO:Defining folds
+2026-02-02 16:14:18,348:INFO:Declaring metric variables
+2026-02-02 16:14:18,354:INFO:Importing untrained model
+2026-02-02 16:14:18,359:INFO:Extra Trees Classifier Imported successfully
+2026-02-02 16:14:18,371:INFO:Starting cross validation
+2026-02-02 16:14:18,374:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:18,853:INFO:Calculating mean and std
+2026-02-02 16:14:18,855:INFO:Creating metrics dataframe
+2026-02-02 16:14:18,858:INFO:Uploading results into container
+2026-02-02 16:14:18,860:INFO:Uploading model into container now
+2026-02-02 16:14:18,861:INFO:_master_model_container: 13
+2026-02-02 16:14:18,861:INFO:_display_container: 3
+2026-02-02 16:14:18,862:INFO:ExtraTreesClassifier(bootstrap=False, ccp_alpha=0.0, class_weight=None,
+                     criterion='gini', max_depth=None, max_features='sqrt',
+                     max_leaf_nodes=None, max_samples=None,
+                     min_impurity_decrease=0.0, min_samples_leaf=1,
+                     min_samples_split=2, min_weight_fraction_leaf=0.0,
+                     monotonic_cst=None, n_estimators=100, n_jobs=-1,
+                     oob_score=False, random_state=321, verbose=0,
+                     warm_start=False)
+2026-02-02 16:14:18,862:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:18,956:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:18,956:INFO:Creating metrics dataframe
+2026-02-02 16:14:18,971:INFO:Initializing Light Gradient Boosting Machine
+2026-02-02 16:14:18,971:INFO:Total runtime is 0.2788839062054952 minutes
+2026-02-02 16:14:18,971:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:18,977:INFO:Initializing create_model()
+2026-02-02 16:14:18,977:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=lightgbm, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:18,977:INFO:Checking exceptions
+2026-02-02 16:14:18,977:INFO:Importing libraries
+2026-02-02 16:14:18,979:INFO:Copying training dataset
+2026-02-02 16:14:18,981:INFO:Defining folds
+2026-02-02 16:14:18,986:INFO:Declaring metric variables
+2026-02-02 16:14:18,992:INFO:Importing untrained model
+2026-02-02 16:14:18,997:INFO:Light Gradient Boosting Machine Imported successfully
+2026-02-02 16:14:19,013:INFO:Starting cross validation
+2026-02-02 16:14:19,015:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:19,594:INFO:Calculating mean and std
+2026-02-02 16:14:19,596:INFO:Creating metrics dataframe
+2026-02-02 16:14:19,597:INFO:Uploading results into container
+2026-02-02 16:14:19,598:INFO:Uploading model into container now
+2026-02-02 16:14:19,600:INFO:_master_model_container: 14
+2026-02-02 16:14:19,600:INFO:_display_container: 3
+2026-02-02 16:14:19,601:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=321, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0)
+2026-02-02 16:14:19,601:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:19,693:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:19,693:INFO:Creating metrics dataframe
+2026-02-02 16:14:19,702:INFO:Initializing Dummy Classifier
+2026-02-02 16:14:19,702:INFO:Total runtime is 0.29107242027918495 minutes
+2026-02-02 16:14:19,706:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:19,706:INFO:Initializing create_model()
+2026-02-02 16:14:19,707:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=dummy, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B2CCC7B700>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:19,707:INFO:Checking exceptions
+2026-02-02 16:14:19,707:INFO:Importing libraries
+2026-02-02 16:14:19,707:INFO:Copying training dataset
+2026-02-02 16:14:19,712:INFO:Defining folds
+2026-02-02 16:14:19,712:INFO:Declaring metric variables
+2026-02-02 16:14:19,718:INFO:Importing untrained model
+2026-02-02 16:14:19,725:INFO:Dummy Classifier Imported successfully
+2026-02-02 16:14:19,737:INFO:Starting cross validation
+2026-02-02 16:14:19,739:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:19,887:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-02-02 16:14:19,887:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-02-02 16:14:19,909:INFO:Calculating mean and std
+2026-02-02 16:14:19,909:INFO:Creating metrics dataframe
+2026-02-02 16:14:19,915:INFO:Uploading results into container
+2026-02-02 16:14:19,915:INFO:Uploading model into container now
+2026-02-02 16:14:19,916:INFO:_master_model_container: 15
+2026-02-02 16:14:19,916:INFO:_display_container: 3
+2026-02-02 16:14:19,917:INFO:DummyClassifier(constant=None, random_state=321, strategy='prior')
+2026-02-02 16:14:19,917:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:20,004:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:20,006:INFO:Creating metrics dataframe
+2026-02-02 16:14:20,017:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py:323: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+  master_display_.apply(
+
+2026-02-02 16:14:20,030:INFO:Initializing create_model()
+2026-02-02 16:14:20,032:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:20,032:INFO:Checking exceptions
+2026-02-02 16:14:20,034:INFO:Importing libraries
+2026-02-02 16:14:20,035:INFO:Copying training dataset
+2026-02-02 16:14:20,038:INFO:Defining folds
+2026-02-02 16:14:20,038:INFO:Declaring metric variables
+2026-02-02 16:14:20,038:INFO:Importing untrained model
+2026-02-02 16:14:20,038:INFO:Declaring custom model
+2026-02-02 16:14:20,038:INFO:Gradient Boosting Classifier Imported successfully
+2026-02-02 16:14:20,038:INFO:Cross validation set to False
+2026-02-02 16:14:20,038:INFO:Fitting Model
+2026-02-02 16:14:20,212:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:14:20,212:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:20,334:INFO:_master_model_container: 15
+2026-02-02 16:14:20,334:INFO:_display_container: 3
+2026-02-02 16:14:20,335:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:14:20,335:INFO:compare_models() successfully completed......................................
+2026-02-02 16:14:20,369:INFO:Initializing tune_model()
+2026-02-02 16:14:20,370:INFO:tune_model(estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=3, round=4, n_iter=10, custom_grid=None, optimize=F1, custom_scorer=None, search_library=scikit-learn, search_algorithm=None, early_stopping=False, early_stopping_max_iters=10, choose_better=True, fit_kwargs=None, groups=None, return_tuner=False, verbose=True, tuner_verbose=True, return_train_score=False, kwargs={}, self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>)
+2026-02-02 16:14:20,370:INFO:Checking exceptions
+2026-02-02 16:14:20,393:INFO:Copying training dataset
+2026-02-02 16:14:20,397:INFO:Checking base model
+2026-02-02 16:14:20,397:INFO:Base model : Gradient Boosting Classifier
+2026-02-02 16:14:20,402:INFO:Declaring metric variables
+2026-02-02 16:14:20,408:INFO:Defining Hyperparameters
+2026-02-02 16:14:20,492:INFO:Tuning with n_jobs=-1
+2026-02-02 16:14:20,492:INFO:Initializing RandomizedSearchCV
+2026-02-02 16:14:22,315:INFO:best_params: {'actual_estimator__subsample': 0.95, 'actual_estimator__n_estimators': 80, 'actual_estimator__min_samples_split': 4, 'actual_estimator__min_samples_leaf': 3, 'actual_estimator__min_impurity_decrease': 0.01, 'actual_estimator__max_features': 'sqrt', 'actual_estimator__max_depth': 5, 'actual_estimator__learning_rate': 0.3}
+2026-02-02 16:14:22,317:INFO:Hyperparameter search completed
+2026-02-02 16:14:22,317:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:22,317:INFO:Initializing create_model()
+2026-02-02 16:14:22,317:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001B298AEC820>, model_only=True, return_train_score=False, error_score=0.0, kwargs={'subsample': 0.95, 'n_estimators': 80, 'min_samples_split': 4, 'min_samples_leaf': 3, 'min_impurity_decrease': 0.01, 'max_features': 'sqrt', 'max_depth': 5, 'learning_rate': 0.3})
+2026-02-02 16:14:22,317:INFO:Checking exceptions
+2026-02-02 16:14:22,317:INFO:Importing libraries
+2026-02-02 16:14:22,321:INFO:Copying training dataset
+2026-02-02 16:14:22,323:INFO:Defining folds
+2026-02-02 16:14:22,323:INFO:Declaring metric variables
+2026-02-02 16:14:22,331:INFO:Importing untrained model
+2026-02-02 16:14:22,331:INFO:Declaring custom model
+2026-02-02 16:14:22,338:INFO:Gradient Boosting Classifier Imported successfully
+2026-02-02 16:14:22,350:INFO:Starting cross validation
+2026-02-02 16:14:22,353:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:22,635:INFO:Calculating mean and std
+2026-02-02 16:14:22,635:INFO:Creating metrics dataframe
+2026-02-02 16:14:22,637:INFO:Finalizing model
+2026-02-02 16:14:22,841:INFO:Uploading results into container
+2026-02-02 16:14:22,843:INFO:Uploading model into container now
+2026-02-02 16:14:22,843:INFO:_master_model_container: 16
+2026-02-02 16:14:22,843:INFO:_display_container: 4
+2026-02-02 16:14:22,843:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:14:22,843:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:22,943:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:22,943:INFO:choose_better activated
+2026-02-02 16:14:22,948:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:14:22,948:INFO:Initializing create_model()
+2026-02-02 16:14:22,948:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:14:22,948:INFO:Checking exceptions
+2026-02-02 16:14:22,948:INFO:Importing libraries
+2026-02-02 16:14:22,948:INFO:Copying training dataset
+2026-02-02 16:14:22,957:INFO:Defining folds
+2026-02-02 16:14:22,957:INFO:Declaring metric variables
+2026-02-02 16:14:22,957:INFO:Importing untrained model
+2026-02-02 16:14:22,957:INFO:Declaring custom model
+2026-02-02 16:14:22,957:INFO:Gradient Boosting Classifier Imported successfully
+2026-02-02 16:14:22,957:INFO:Starting cross validation
+2026-02-02 16:14:22,957:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:14:23,282:INFO:Calculating mean and std
+2026-02-02 16:14:23,282:INFO:Creating metrics dataframe
+2026-02-02 16:14:23,282:INFO:Finalizing model
+2026-02-02 16:14:23,483:INFO:Uploading results into container
+2026-02-02 16:14:23,483:INFO:Uploading model into container now
+2026-02-02 16:14:23,483:INFO:_master_model_container: 17
+2026-02-02 16:14:23,483:INFO:_display_container: 5
+2026-02-02 16:14:23,483:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:14:23,483:INFO:create_model() successfully completed......................................
+2026-02-02 16:14:23,582:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:14:23,582:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False) result for F1 is 0.7498
+2026-02-02 16:14:23,582:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False) result for F1 is 0.7523
+2026-02-02 16:14:23,582:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False) is best model
+2026-02-02 16:14:23,582:INFO:choose_better completed
+2026-02-02 16:14:23,597:INFO:_master_model_container: 17
+2026-02-02 16:14:23,597:INFO:_display_container: 4
+2026-02-02 16:14:23,597:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:14:23,597:INFO:tune_model() successfully completed......................................
+2026-02-02 16:14:23,732:INFO:Initializing evaluate_model()
+2026-02-02 16:14:23,732:INFO:evaluate_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=None, fit_kwargs=None, plot_kwargs=None, feature_name=None, groups=None)
+2026-02-02 16:14:23,750:INFO:Initializing plot_model()
+2026-02-02 16:14:23,750:INFO:plot_model(plot=pipeline, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001B2CBBBD150>, system=True)
+2026-02-02 16:14:23,750:INFO:Checking exceptions
+2026-02-02 16:14:23,755:INFO:Preloading libraries
+2026-02-02 16:14:23,766:INFO:Copying training dataset
+2026-02-02 16:14:23,766:INFO:Plot type: pipeline
+2026-02-02 16:14:24,085:INFO:Visual Rendered Successfully
+2026-02-02 16:14:24,183:INFO:plot_model() successfully completed......................................
+2026-02-02 16:16:47,879:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:16:47,879:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:16:47,879:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:16:47,879:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-02-02 16:16:50,666:INFO:PyCaret ClassificationExperiment
+2026-02-02 16:16:50,666:INFO:Logging name: clf-default-name
+2026-02-02 16:16:50,666:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2026-02-02 16:16:50,667:INFO:version 3.3.2
+2026-02-02 16:16:50,667:INFO:Initializing setup()
+2026-02-02 16:16:50,667:INFO:self.USI: 72e9
+2026-02-02 16:16:50,667:INFO:self._variable_keys: {'_ml_usecase', 'seed', 'fix_imbalance', 'USI', 'data', 'n_jobs_param', 'exp_name_log', '_available_plots', 'memory', 'y', 'X_train', 'fold_groups_param', 'y_test', 'html_param', 'y_train', 'exp_id', 'gpu_n_jobs_param', 'pipeline', 'log_plots_param', 'X', 'fold_generator', 'target_param', 'fold_shuffle_param', 'logging_param', 'is_multiclass', 'X_test', 'gpu_param', 'idx'}
+2026-02-02 16:16:50,667:INFO:Checking environment
+2026-02-02 16:16:50,667:INFO:python_version: 3.10.6
+2026-02-02 16:16:50,667:INFO:python_build: ('tags/v3.10.6:9c7b4bd', 'Aug  1 2022 21:53:49')
+2026-02-02 16:16:50,667:INFO:machine: AMD64
+2026-02-02 16:16:50,667:INFO:platform: Windows-10-10.0.26200-SP0
+2026-02-02 16:16:50,667:INFO:Memory: svmem(total=16891633664, available=5695410176, percent=66.3, used=11196223488, free=5695410176)
+2026-02-02 16:16:50,668:INFO:Physical Core: 8
+2026-02-02 16:16:50,668:INFO:Logical Core: 12
+2026-02-02 16:16:50,668:INFO:Checking libraries
+2026-02-02 16:16:50,668:INFO:System:
+2026-02-02 16:16:50,668:INFO:    python: 3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]
+2026-02-02 16:16:50,668:INFO:executable: c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\Scripts\python.exe
+2026-02-02 16:16:50,668:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-02-02 16:16:50,668:INFO:PyCaret required dependencies:
+2026-02-02 16:16:50,690:INFO:                 pip: 22.2.1
+2026-02-02 16:16:50,690:INFO:          setuptools: 63.2.0
+2026-02-02 16:16:50,690:INFO:             pycaret: 3.3.2
+2026-02-02 16:16:50,690:INFO:             IPython: 8.38.0
+2026-02-02 16:16:50,690:INFO:          ipywidgets: 8.1.8
+2026-02-02 16:16:50,690:INFO:                tqdm: 4.67.1
+2026-02-02 16:16:50,690:INFO:               numpy: 1.26.4
+2026-02-02 16:16:50,690:INFO:              pandas: 2.1.4
+2026-02-02 16:16:50,690:INFO:              jinja2: 3.1.6
+2026-02-02 16:16:50,690:INFO:               scipy: 1.11.4
+2026-02-02 16:16:50,690:INFO:              joblib: 1.3.2
+2026-02-02 16:16:50,690:INFO:             sklearn: 1.4.2
+2026-02-02 16:16:50,690:INFO:                pyod: 2.0.6
+2026-02-02 16:16:50,690:INFO:            imblearn: 0.14.1
+2026-02-02 16:16:50,690:INFO:   category_encoders: 2.7.0
+2026-02-02 16:16:50,690:INFO:            lightgbm: 4.6.0
+2026-02-02 16:16:50,690:INFO:               numba: 0.63.1
+2026-02-02 16:16:50,690:INFO:            requests: 2.32.5
+2026-02-02 16:16:50,690:INFO:          matplotlib: 3.7.5
+2026-02-02 16:16:50,690:INFO:          scikitplot: 0.3.7
+2026-02-02 16:16:50,690:INFO:         yellowbrick: 1.5
+2026-02-02 16:16:50,691:INFO:              plotly: 6.5.2
+2026-02-02 16:16:50,691:INFO:    plotly-resampler: Not installed
+2026-02-02 16:16:50,691:INFO:             kaleido: 1.2.0
+2026-02-02 16:16:50,691:INFO:           schemdraw: 0.15
+2026-02-02 16:16:50,691:INFO:         statsmodels: 0.14.6
+2026-02-02 16:16:50,691:INFO:              sktime: 0.26.0
+2026-02-02 16:16:50,691:INFO:               tbats: 1.1.3
+2026-02-02 16:16:50,691:INFO:            pmdarima: 2.0.4
+2026-02-02 16:16:50,691:INFO:              psutil: 7.2.2
+2026-02-02 16:16:50,691:INFO:          markupsafe: 3.0.3
+2026-02-02 16:16:50,691:INFO:             pickle5: Not installed
+2026-02-02 16:16:50,691:INFO:         cloudpickle: 3.1.2
+2026-02-02 16:16:50,691:INFO:         deprecation: 2.1.0
+2026-02-02 16:16:50,691:INFO:              xxhash: 3.6.0
+2026-02-02 16:16:50,691:INFO:           wurlitzer: Not installed
+2026-02-02 16:16:50,691:INFO:PyCaret optional dependencies:
+2026-02-02 16:16:50,695:INFO:                shap: Not installed
+2026-02-02 16:16:50,695:INFO:           interpret: Not installed
+2026-02-02 16:16:50,695:INFO:                umap: Not installed
+2026-02-02 16:16:50,695:INFO:     ydata_profiling: Not installed
+2026-02-02 16:16:50,695:INFO:  explainerdashboard: Not installed
+2026-02-02 16:16:50,695:INFO:             autoviz: Not installed
+2026-02-02 16:16:50,695:INFO:           fairlearn: Not installed
+2026-02-02 16:16:50,695:INFO:          deepchecks: Not installed
+2026-02-02 16:16:50,695:INFO:             xgboost: Not installed
+2026-02-02 16:16:50,695:INFO:            catboost: Not installed
+2026-02-02 16:16:50,695:INFO:              kmodes: Not installed
+2026-02-02 16:16:50,695:INFO:             mlxtend: Not installed
+2026-02-02 16:16:50,695:INFO:       statsforecast: Not installed
+2026-02-02 16:16:50,695:INFO:        tune_sklearn: Not installed
+2026-02-02 16:16:50,695:INFO:                 ray: Not installed
+2026-02-02 16:16:50,695:INFO:            hyperopt: Not installed
+2026-02-02 16:16:50,695:INFO:              optuna: Not installed
+2026-02-02 16:16:50,695:INFO:               skopt: Not installed
+2026-02-02 16:16:50,695:INFO:              mlflow: Not installed
+2026-02-02 16:16:50,695:INFO:              gradio: Not installed
+2026-02-02 16:16:50,695:INFO:             fastapi: Not installed
+2026-02-02 16:16:50,695:INFO:             uvicorn: Not installed
+2026-02-02 16:16:50,695:INFO:              m2cgen: Not installed
+2026-02-02 16:16:50,695:INFO:           evidently: Not installed
+2026-02-02 16:16:50,695:INFO:               fugue: Not installed
+2026-02-02 16:16:50,695:INFO:           streamlit: Not installed
+2026-02-02 16:16:50,695:INFO:             prophet: Not installed
+2026-02-02 16:16:50,695:INFO:None
+2026-02-02 16:16:50,700:INFO:Set up data.
+2026-02-02 16:16:50,705:INFO:Set up folding strategy.
+2026-02-02 16:16:50,705:INFO:Set up train/test split.
+2026-02-02 16:16:50,711:INFO:Set up index.
+2026-02-02 16:16:50,711:INFO:Assigning column types.
+2026-02-02 16:16:50,713:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2026-02-02 16:16:50,753:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-02-02 16:16:50,757:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2026-02-02 16:16:50,786:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,786:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,814:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-02-02 16:16:50,814:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2026-02-02 16:16:50,826:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,826:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,826:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2026-02-02 16:16:50,853:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2026-02-02 16:16:50,876:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,876:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,908:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2026-02-02 16:16:50,925:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,925:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,925:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2026-02-02 16:16:50,978:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:50,978:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:51,023:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:51,023:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:51,025:INFO:Preparing preprocessing pipeline...
+2026-02-02 16:16:51,025:INFO:Set up simple imputation.
+2026-02-02 16:16:51,025:INFO:Set up encoding of ordinal features.
+2026-02-02 16:16:51,025:INFO:Set up encoding of categorical features.
+2026-02-02 16:16:51,073:INFO:Finished creating preprocessing pipeline.
+2026-02-02 16:16:51,084:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\Danieldlrt09\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['Pclass', 'Age', 'SibSp', 'Parch',
+                                             'Fare'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                ('categorical_imputer...
+                                                               mapping=[{'col': 'Sex',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': female    0
+male      1
+NaN      -1
+dtype: int64}],
+                                                               return_df=True,
+                                                               verbose=0))),
+                ('onehot_encoding',
+                 TransformerWrapper(exclude=None, include=['Embarked'],
+                                    transformer=OneHotEncoder(cols=['Embarked'],
+                                                              drop_invariant=False,
+                                                              handle_missing='return_nan',
+                                                              handle_unknown='value',
+                                                              return_df=True,
+                                                              use_cat_names=True,
+                                                              verbose=0)))],
+         verbose=False)
+2026-02-02 16:16:51,084:INFO:Creating final display dataframe.
+2026-02-02 16:16:51,220:INFO:Setup _display_container:                     Description             Value
+0                    Session id               321
+1                        Target          Survived
+2                   Target type            Binary
+3           Original data shape          (891, 8)
+4        Transformed data shape         (891, 10)
+5   Transformed train set shape         (623, 10)
+6    Transformed test set shape         (268, 10)
+7              Numeric features                 5
+8          Categorical features                 2
+9      Rows with missing values             20.1%
+10                   Preprocess              True
+11              Imputation type            simple
+12           Numeric imputation              mean
+13       Categorical imputation              mode
+14     Maximum one-hot encoding                25
+15              Encoding method              None
+16               Fold Generator   StratifiedKFold
+17                  Fold Number                 3
+18                     CPU Jobs                -1
+19                      Use GPU             False
+20               Log Experiment             False
+21              Experiment Name  clf-default-name
+22                          USI              72e9
+2026-02-02 16:16:51,269:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:51,269:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:51,316:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:51,316:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-02-02 16:16:51,316:INFO:setup() successfully completed in 0.65s...............
+2026-02-02 16:16:51,346:INFO:Initializing create_model()
+2026-02-02 16:16:51,346:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=nb, fold=3, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:16:51,346:INFO:Checking exceptions
+2026-02-02 16:16:51,365:INFO:Importing libraries
+2026-02-02 16:16:51,365:INFO:Copying training dataset
+2026-02-02 16:16:51,370:INFO:Defining folds
+2026-02-02 16:16:51,370:INFO:Declaring metric variables
+2026-02-02 16:16:51,374:INFO:Importing untrained model
+2026-02-02 16:16:51,377:INFO:Naive Bayes Imported successfully
+2026-02-02 16:16:51,385:INFO:Starting cross validation
+2026-02-02 16:16:51,386:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:16:56,070:INFO:Calculating mean and std
+2026-02-02 16:16:56,070:INFO:Creating metrics dataframe
+2026-02-02 16:16:56,085:INFO:Finalizing model
+2026-02-02 16:16:56,138:INFO:Uploading results into container
+2026-02-02 16:16:56,140:INFO:Uploading model into container now
+2026-02-02 16:16:56,151:INFO:_master_model_container: 1
+2026-02-02 16:16:56,151:INFO:_display_container: 2
+2026-02-02 16:16:56,151:INFO:GaussianNB(priors=None, var_smoothing=1e-09)
+2026-02-02 16:16:56,152:INFO:create_model() successfully completed......................................
+2026-02-02 16:16:56,234:INFO:Initializing compare_models()
+2026-02-02 16:16:56,234:INFO:compare_models(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, include=None, fold=None, round=4, cross_validation=True, sort=AUC, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'AUC', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'probability_threshold': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.classification.oop.ClassificationExperiment'>}, exclude=None)
+2026-02-02 16:16:56,240:INFO:Checking exceptions
+2026-02-02 16:16:56,244:INFO:Preparing display monitor
+2026-02-02 16:16:56,268:INFO:Initializing Logistic Regression
+2026-02-02 16:16:56,269:INFO:Total runtime is 1.6589959462483723e-05 minutes
+2026-02-02 16:16:56,272:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:16:56,274:INFO:Initializing create_model()
+2026-02-02 16:16:56,274:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=lr, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:16:56,275:INFO:Checking exceptions
+2026-02-02 16:16:56,275:INFO:Importing libraries
+2026-02-02 16:16:56,275:INFO:Copying training dataset
+2026-02-02 16:16:56,279:INFO:Defining folds
+2026-02-02 16:16:56,279:INFO:Declaring metric variables
+2026-02-02 16:16:56,282:INFO:Importing untrained model
+2026-02-02 16:16:56,288:INFO:Logistic Regression Imported successfully
+2026-02-02 16:16:56,296:INFO:Starting cross validation
+2026-02-02 16:16:56,299:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:16:59,299:INFO:Calculating mean and std
+2026-02-02 16:16:59,300:INFO:Creating metrics dataframe
+2026-02-02 16:16:59,302:INFO:Uploading results into container
+2026-02-02 16:16:59,303:INFO:Uploading model into container now
+2026-02-02 16:16:59,303:INFO:_master_model_container: 2
+2026-02-02 16:16:59,303:INFO:_display_container: 3
+2026-02-02 16:16:59,303:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=321, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2026-02-02 16:16:59,303:INFO:create_model() successfully completed......................................
+2026-02-02 16:16:59,373:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:16:59,373:INFO:Creating metrics dataframe
+2026-02-02 16:16:59,386:INFO:Initializing K Neighbors Classifier
+2026-02-02 16:16:59,386:INFO:Total runtime is 0.05195964177449545 minutes
+2026-02-02 16:16:59,386:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:16:59,386:INFO:Initializing create_model()
+2026-02-02 16:16:59,386:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=knn, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:16:59,386:INFO:Checking exceptions
+2026-02-02 16:16:59,386:INFO:Importing libraries
+2026-02-02 16:16:59,386:INFO:Copying training dataset
+2026-02-02 16:16:59,386:INFO:Defining folds
+2026-02-02 16:16:59,386:INFO:Declaring metric variables
+2026-02-02 16:16:59,396:INFO:Importing untrained model
+2026-02-02 16:16:59,399:INFO:K Neighbors Classifier Imported successfully
+2026-02-02 16:16:59,404:INFO:Starting cross validation
+2026-02-02 16:16:59,404:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:02,096:INFO:Calculating mean and std
+2026-02-02 16:17:02,099:INFO:Creating metrics dataframe
+2026-02-02 16:17:02,102:INFO:Uploading results into container
+2026-02-02 16:17:02,103:INFO:Uploading model into container now
+2026-02-02 16:17:02,103:INFO:_master_model_container: 3
+2026-02-02 16:17:02,105:INFO:_display_container: 3
+2026-02-02 16:17:02,106:INFO:KNeighborsClassifier(algorithm='auto', leaf_size=30, metric='minkowski',
+                     metric_params=None, n_jobs=-1, n_neighbors=5, p=2,
+                     weights='uniform')
+2026-02-02 16:17:02,107:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:02,184:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:02,184:INFO:Creating metrics dataframe
+2026-02-02 16:17:02,186:INFO:Initializing Naive Bayes
+2026-02-02 16:17:02,186:INFO:Total runtime is 0.09862268368403118 minutes
+2026-02-02 16:17:02,186:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:02,186:INFO:Initializing create_model()
+2026-02-02 16:17:02,186:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=nb, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:02,186:INFO:Checking exceptions
+2026-02-02 16:17:02,186:INFO:Importing libraries
+2026-02-02 16:17:02,186:INFO:Copying training dataset
+2026-02-02 16:17:02,196:INFO:Defining folds
+2026-02-02 16:17:02,196:INFO:Declaring metric variables
+2026-02-02 16:17:02,201:INFO:Importing untrained model
+2026-02-02 16:17:02,204:INFO:Naive Bayes Imported successfully
+2026-02-02 16:17:02,206:INFO:Starting cross validation
+2026-02-02 16:17:02,206:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:05,317:INFO:Calculating mean and std
+2026-02-02 16:17:05,317:INFO:Creating metrics dataframe
+2026-02-02 16:17:05,317:INFO:Uploading results into container
+2026-02-02 16:17:05,317:INFO:Uploading model into container now
+2026-02-02 16:17:05,317:INFO:_master_model_container: 4
+2026-02-02 16:17:05,317:INFO:_display_container: 3
+2026-02-02 16:17:05,317:INFO:GaussianNB(priors=None, var_smoothing=1e-09)
+2026-02-02 16:17:05,323:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:05,415:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:05,416:INFO:Creating metrics dataframe
+2026-02-02 16:17:05,423:INFO:Initializing Decision Tree Classifier
+2026-02-02 16:17:05,423:INFO:Total runtime is 0.15257888237635298 minutes
+2026-02-02 16:17:05,427:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:05,427:INFO:Initializing create_model()
+2026-02-02 16:17:05,427:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=dt, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:05,427:INFO:Checking exceptions
+2026-02-02 16:17:05,427:INFO:Importing libraries
+2026-02-02 16:17:05,427:INFO:Copying training dataset
+2026-02-02 16:17:05,430:INFO:Defining folds
+2026-02-02 16:17:05,431:INFO:Declaring metric variables
+2026-02-02 16:17:05,434:INFO:Importing untrained model
+2026-02-02 16:17:05,436:INFO:Decision Tree Classifier Imported successfully
+2026-02-02 16:17:05,444:INFO:Starting cross validation
+2026-02-02 16:17:05,444:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:05,523:INFO:Calculating mean and std
+2026-02-02 16:17:05,524:INFO:Creating metrics dataframe
+2026-02-02 16:17:05,524:INFO:Uploading results into container
+2026-02-02 16:17:05,526:INFO:Uploading model into container now
+2026-02-02 16:17:05,526:INFO:_master_model_container: 5
+2026-02-02 16:17:05,526:INFO:_display_container: 3
+2026-02-02 16:17:05,526:INFO:DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       monotonic_cst=None, random_state=321, splitter='best')
+2026-02-02 16:17:05,526:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:05,593:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:05,593:INFO:Creating metrics dataframe
+2026-02-02 16:17:05,598:INFO:Initializing SVM - Linear Kernel
+2026-02-02 16:17:05,598:INFO:Total runtime is 0.15550111929575605 minutes
+2026-02-02 16:17:05,602:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:05,604:INFO:Initializing create_model()
+2026-02-02 16:17:05,604:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=svm, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:05,604:INFO:Checking exceptions
+2026-02-02 16:17:05,604:INFO:Importing libraries
+2026-02-02 16:17:05,604:INFO:Copying training dataset
+2026-02-02 16:17:05,604:INFO:Defining folds
+2026-02-02 16:17:05,604:INFO:Declaring metric variables
+2026-02-02 16:17:05,613:INFO:Importing untrained model
+2026-02-02 16:17:05,616:INFO:SVM - Linear Kernel Imported successfully
+2026-02-02 16:17:05,624:INFO:Starting cross validation
+2026-02-02 16:17:05,626:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:05,706:INFO:Calculating mean and std
+2026-02-02 16:17:05,707:INFO:Creating metrics dataframe
+2026-02-02 16:17:05,707:INFO:Uploading results into container
+2026-02-02 16:17:05,707:INFO:Uploading model into container now
+2026-02-02 16:17:05,707:INFO:_master_model_container: 6
+2026-02-02 16:17:05,707:INFO:_display_container: 3
+2026-02-02 16:17:05,707:INFO:SGDClassifier(alpha=0.0001, average=False, class_weight=None,
+              early_stopping=False, epsilon=0.1, eta0=0.001, fit_intercept=True,
+              l1_ratio=0.15, learning_rate='optimal', loss='hinge',
+              max_iter=1000, n_iter_no_change=5, n_jobs=-1, penalty='l2',
+              power_t=0.5, random_state=321, shuffle=True, tol=0.001,
+              validation_fraction=0.1, verbose=0, warm_start=False)
+2026-02-02 16:17:05,707:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:05,773:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:05,773:INFO:Creating metrics dataframe
+2026-02-02 16:17:05,780:INFO:Initializing Ridge Classifier
+2026-02-02 16:17:05,780:INFO:Total runtime is 0.15852945645650232 minutes
+2026-02-02 16:17:05,781:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:05,783:INFO:Initializing create_model()
+2026-02-02 16:17:05,783:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=ridge, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:05,783:INFO:Checking exceptions
+2026-02-02 16:17:05,783:INFO:Importing libraries
+2026-02-02 16:17:05,783:INFO:Copying training dataset
+2026-02-02 16:17:05,787:INFO:Defining folds
+2026-02-02 16:17:05,787:INFO:Declaring metric variables
+2026-02-02 16:17:05,789:INFO:Importing untrained model
+2026-02-02 16:17:05,789:INFO:Ridge Classifier Imported successfully
+2026-02-02 16:17:05,796:INFO:Starting cross validation
+2026-02-02 16:17:05,800:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:05,872:INFO:Calculating mean and std
+2026-02-02 16:17:05,874:INFO:Creating metrics dataframe
+2026-02-02 16:17:05,876:INFO:Uploading results into container
+2026-02-02 16:17:05,877:INFO:Uploading model into container now
+2026-02-02 16:17:05,877:INFO:_master_model_container: 7
+2026-02-02 16:17:05,877:INFO:_display_container: 3
+2026-02-02 16:17:05,878:INFO:RidgeClassifier(alpha=1.0, class_weight=None, copy_X=True, fit_intercept=True,
+                max_iter=None, positive=False, random_state=321, solver='auto',
+                tol=0.0001)
+2026-02-02 16:17:05,878:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:05,943:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:05,948:INFO:Creating metrics dataframe
+2026-02-02 16:17:05,954:INFO:Initializing Random Forest Classifier
+2026-02-02 16:17:05,954:INFO:Total runtime is 0.16141885916392013 minutes
+2026-02-02 16:17:05,954:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:05,954:INFO:Initializing create_model()
+2026-02-02 16:17:05,954:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=rf, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:05,954:INFO:Checking exceptions
+2026-02-02 16:17:05,954:INFO:Importing libraries
+2026-02-02 16:17:05,954:INFO:Copying training dataset
+2026-02-02 16:17:05,954:INFO:Defining folds
+2026-02-02 16:17:05,954:INFO:Declaring metric variables
+2026-02-02 16:17:05,954:INFO:Importing untrained model
+2026-02-02 16:17:05,965:INFO:Random Forest Classifier Imported successfully
+2026-02-02 16:17:05,965:INFO:Starting cross validation
+2026-02-02 16:17:05,965:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:06,262:INFO:Calculating mean and std
+2026-02-02 16:17:06,263:INFO:Creating metrics dataframe
+2026-02-02 16:17:06,266:INFO:Uploading results into container
+2026-02-02 16:17:06,266:INFO:Uploading model into container now
+2026-02-02 16:17:06,266:INFO:_master_model_container: 8
+2026-02-02 16:17:06,266:INFO:_display_container: 3
+2026-02-02 16:17:06,266:INFO:RandomForestClassifier(bootstrap=True, ccp_alpha=0.0, class_weight=None,
+                       criterion='gini', max_depth=None, max_features='sqrt',
+                       max_leaf_nodes=None, max_samples=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       monotonic_cst=None, n_estimators=100, n_jobs=-1,
+                       oob_score=False, random_state=321, verbose=0,
+                       warm_start=False)
+2026-02-02 16:17:06,266:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:06,329:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:06,329:INFO:Creating metrics dataframe
+2026-02-02 16:17:06,337:INFO:Initializing Quadratic Discriminant Analysis
+2026-02-02 16:17:06,337:INFO:Total runtime is 0.16781628529230758 minutes
+2026-02-02 16:17:06,337:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:06,337:INFO:Initializing create_model()
+2026-02-02 16:17:06,337:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=qda, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:06,337:INFO:Checking exceptions
+2026-02-02 16:17:06,337:INFO:Importing libraries
+2026-02-02 16:17:06,337:INFO:Copying training dataset
+2026-02-02 16:17:06,343:INFO:Defining folds
+2026-02-02 16:17:06,343:INFO:Declaring metric variables
+2026-02-02 16:17:06,345:INFO:Importing untrained model
+2026-02-02 16:17:06,347:INFO:Quadratic Discriminant Analysis Imported successfully
+2026-02-02 16:17:06,353:INFO:Starting cross validation
+2026-02-02 16:17:06,357:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:06,393:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-02-02 16:17:06,395:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-02-02 16:17:06,397:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\discriminant_analysis.py:935: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2026-02-02 16:17:06,427:INFO:Calculating mean and std
+2026-02-02 16:17:06,427:INFO:Creating metrics dataframe
+2026-02-02 16:17:06,429:INFO:Uploading results into container
+2026-02-02 16:17:06,429:INFO:Uploading model into container now
+2026-02-02 16:17:06,431:INFO:_master_model_container: 9
+2026-02-02 16:17:06,431:INFO:_display_container: 3
+2026-02-02 16:17:06,431:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001)
+2026-02-02 16:17:06,431:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:06,497:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:06,497:INFO:Creating metrics dataframe
+2026-02-02 16:17:06,503:INFO:Initializing Ada Boost Classifier
+2026-02-02 16:17:06,503:INFO:Total runtime is 0.1705835064252218 minutes
+2026-02-02 16:17:06,503:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:06,503:INFO:Initializing create_model()
+2026-02-02 16:17:06,503:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=ada, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:06,503:INFO:Checking exceptions
+2026-02-02 16:17:06,503:INFO:Importing libraries
+2026-02-02 16:17:06,503:INFO:Copying training dataset
+2026-02-02 16:17:06,503:INFO:Defining folds
+2026-02-02 16:17:06,503:INFO:Declaring metric variables
+2026-02-02 16:17:06,515:INFO:Importing untrained model
+2026-02-02 16:17:06,516:INFO:Ada Boost Classifier Imported successfully
+2026-02-02 16:17:06,524:INFO:Starting cross validation
+2026-02-02 16:17:06,524:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:06,561:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-02-02 16:17:06,563:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-02-02 16:17:06,563:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2026-02-02 16:17:06,679:INFO:Calculating mean and std
+2026-02-02 16:17:06,680:INFO:Creating metrics dataframe
+2026-02-02 16:17:06,684:INFO:Uploading results into container
+2026-02-02 16:17:06,684:INFO:Uploading model into container now
+2026-02-02 16:17:06,684:INFO:_master_model_container: 10
+2026-02-02 16:17:06,684:INFO:_display_container: 3
+2026-02-02 16:17:06,684:INFO:AdaBoostClassifier(algorithm='SAMME.R', estimator=None, learning_rate=1.0,
+                   n_estimators=50, random_state=321)
+2026-02-02 16:17:06,684:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:06,755:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:06,755:INFO:Creating metrics dataframe
+2026-02-02 16:17:06,764:INFO:Initializing Gradient Boosting Classifier
+2026-02-02 16:17:06,764:INFO:Total runtime is 0.17491902907689416 minutes
+2026-02-02 16:17:06,766:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:06,766:INFO:Initializing create_model()
+2026-02-02 16:17:06,766:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=gbc, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:06,766:INFO:Checking exceptions
+2026-02-02 16:17:06,766:INFO:Importing libraries
+2026-02-02 16:17:06,766:INFO:Copying training dataset
+2026-02-02 16:17:06,773:INFO:Defining folds
+2026-02-02 16:17:06,773:INFO:Declaring metric variables
+2026-02-02 16:17:06,773:INFO:Importing untrained model
+2026-02-02 16:17:06,783:INFO:Gradient Boosting Classifier Imported successfully
+2026-02-02 16:17:06,800:INFO:Starting cross validation
+2026-02-02 16:17:06,803:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:06,980:INFO:Calculating mean and std
+2026-02-02 16:17:06,980:INFO:Creating metrics dataframe
+2026-02-02 16:17:06,980:INFO:Uploading results into container
+2026-02-02 16:17:06,980:INFO:Uploading model into container now
+2026-02-02 16:17:06,980:INFO:_master_model_container: 11
+2026-02-02 16:17:06,980:INFO:_display_container: 3
+2026-02-02 16:17:06,980:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:17:06,980:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:07,066:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:07,066:INFO:Creating metrics dataframe
+2026-02-02 16:17:07,079:INFO:Initializing Linear Discriminant Analysis
+2026-02-02 16:17:07,079:INFO:Total runtime is 0.1801830887794495 minutes
+2026-02-02 16:17:07,083:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:07,083:INFO:Initializing create_model()
+2026-02-02 16:17:07,083:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=lda, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:07,083:INFO:Checking exceptions
+2026-02-02 16:17:07,083:INFO:Importing libraries
+2026-02-02 16:17:07,083:INFO:Copying training dataset
+2026-02-02 16:17:07,088:INFO:Defining folds
+2026-02-02 16:17:07,088:INFO:Declaring metric variables
+2026-02-02 16:17:07,093:INFO:Importing untrained model
+2026-02-02 16:17:07,104:INFO:Linear Discriminant Analysis Imported successfully
+2026-02-02 16:17:07,114:INFO:Starting cross validation
+2026-02-02 16:17:07,115:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:07,204:INFO:Calculating mean and std
+2026-02-02 16:17:07,204:INFO:Creating metrics dataframe
+2026-02-02 16:17:07,204:INFO:Uploading results into container
+2026-02-02 16:17:07,204:INFO:Uploading model into container now
+2026-02-02 16:17:07,204:INFO:_master_model_container: 12
+2026-02-02 16:17:07,204:INFO:_display_container: 3
+2026-02-02 16:17:07,204:INFO:LinearDiscriminantAnalysis(covariance_estimator=None, n_components=None,
+                           priors=None, shrinkage=None, solver='svd',
+                           store_covariance=False, tol=0.0001)
+2026-02-02 16:17:07,204:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:07,273:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:07,273:INFO:Creating metrics dataframe
+2026-02-02 16:17:07,279:INFO:Initializing Extra Trees Classifier
+2026-02-02 16:17:07,283:INFO:Total runtime is 0.18358114560445152 minutes
+2026-02-02 16:17:07,287:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:07,289:INFO:Initializing create_model()
+2026-02-02 16:17:07,289:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=et, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:07,289:INFO:Checking exceptions
+2026-02-02 16:17:07,289:INFO:Importing libraries
+2026-02-02 16:17:07,289:INFO:Copying training dataset
+2026-02-02 16:17:07,292:INFO:Defining folds
+2026-02-02 16:17:07,292:INFO:Declaring metric variables
+2026-02-02 16:17:07,294:INFO:Importing untrained model
+2026-02-02 16:17:07,298:INFO:Extra Trees Classifier Imported successfully
+2026-02-02 16:17:07,304:INFO:Starting cross validation
+2026-02-02 16:17:07,307:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:07,612:INFO:Calculating mean and std
+2026-02-02 16:17:07,614:INFO:Creating metrics dataframe
+2026-02-02 16:17:07,617:INFO:Uploading results into container
+2026-02-02 16:17:07,618:INFO:Uploading model into container now
+2026-02-02 16:17:07,618:INFO:_master_model_container: 13
+2026-02-02 16:17:07,618:INFO:_display_container: 3
+2026-02-02 16:17:07,620:INFO:ExtraTreesClassifier(bootstrap=False, ccp_alpha=0.0, class_weight=None,
+                     criterion='gini', max_depth=None, max_features='sqrt',
+                     max_leaf_nodes=None, max_samples=None,
+                     min_impurity_decrease=0.0, min_samples_leaf=1,
+                     min_samples_split=2, min_weight_fraction_leaf=0.0,
+                     monotonic_cst=None, n_estimators=100, n_jobs=-1,
+                     oob_score=False, random_state=321, verbose=0,
+                     warm_start=False)
+2026-02-02 16:17:07,620:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:07,683:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:07,683:INFO:Creating metrics dataframe
+2026-02-02 16:17:07,687:INFO:Initializing Light Gradient Boosting Machine
+2026-02-02 16:17:07,687:INFO:Total runtime is 0.19031115372975668 minutes
+2026-02-02 16:17:07,696:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:07,696:INFO:Initializing create_model()
+2026-02-02 16:17:07,696:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=lightgbm, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:07,696:INFO:Checking exceptions
+2026-02-02 16:17:07,696:INFO:Importing libraries
+2026-02-02 16:17:07,696:INFO:Copying training dataset
+2026-02-02 16:17:07,696:INFO:Defining folds
+2026-02-02 16:17:07,696:INFO:Declaring metric variables
+2026-02-02 16:17:07,696:INFO:Importing untrained model
+2026-02-02 16:17:07,704:INFO:Light Gradient Boosting Machine Imported successfully
+2026-02-02 16:17:07,704:INFO:Starting cross validation
+2026-02-02 16:17:07,712:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:08,078:INFO:Calculating mean and std
+2026-02-02 16:17:08,080:INFO:Creating metrics dataframe
+2026-02-02 16:17:08,082:INFO:Uploading results into container
+2026-02-02 16:17:08,083:INFO:Uploading model into container now
+2026-02-02 16:17:08,084:INFO:_master_model_container: 14
+2026-02-02 16:17:08,084:INFO:_display_container: 3
+2026-02-02 16:17:08,084:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=321, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0)
+2026-02-02 16:17:08,084:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:08,154:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:08,154:INFO:Creating metrics dataframe
+2026-02-02 16:17:08,166:INFO:Initializing Dummy Classifier
+2026-02-02 16:17:08,166:INFO:Total runtime is 0.19828572670618694 minutes
+2026-02-02 16:17:08,169:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:08,170:INFO:Initializing create_model()
+2026-02-02 16:17:08,170:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=dummy, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9AE3AF490>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:08,170:INFO:Checking exceptions
+2026-02-02 16:17:08,171:INFO:Importing libraries
+2026-02-02 16:17:08,171:INFO:Copying training dataset
+2026-02-02 16:17:08,173:INFO:Defining folds
+2026-02-02 16:17:08,173:INFO:Declaring metric variables
+2026-02-02 16:17:08,173:INFO:Importing untrained model
+2026-02-02 16:17:08,180:INFO:Dummy Classifier Imported successfully
+2026-02-02 16:17:08,188:INFO:Starting cross validation
+2026-02-02 16:17:08,188:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:08,251:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-02-02 16:17:08,253:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-02-02 16:17:08,253:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-02-02 16:17:08,277:INFO:Calculating mean and std
+2026-02-02 16:17:08,278:INFO:Creating metrics dataframe
+2026-02-02 16:17:08,279:INFO:Uploading results into container
+2026-02-02 16:17:08,280:INFO:Uploading model into container now
+2026-02-02 16:17:08,280:INFO:_master_model_container: 15
+2026-02-02 16:17:08,280:INFO:_display_container: 3
+2026-02-02 16:17:08,281:INFO:DummyClassifier(constant=None, random_state=321, strategy='prior')
+2026-02-02 16:17:08,281:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:08,351:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:08,351:INFO:Creating metrics dataframe
+2026-02-02 16:17:08,362:WARNING:c:\Users\Danieldlrt09\OneDrive - Universidad Simón Bolívar\Documentos\DataScience_Proyects\Proyecto 4\venv\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py:323: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+  master_display_.apply(
+
+2026-02-02 16:17:08,371:INFO:Initializing create_model()
+2026-02-02 16:17:08,371:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:08,371:INFO:Checking exceptions
+2026-02-02 16:17:08,373:INFO:Importing libraries
+2026-02-02 16:17:08,373:INFO:Copying training dataset
+2026-02-02 16:17:08,377:INFO:Defining folds
+2026-02-02 16:17:08,377:INFO:Declaring metric variables
+2026-02-02 16:17:08,377:INFO:Importing untrained model
+2026-02-02 16:17:08,377:INFO:Declaring custom model
+2026-02-02 16:17:08,377:INFO:Gradient Boosting Classifier Imported successfully
+2026-02-02 16:17:08,378:INFO:Cross validation set to False
+2026-02-02 16:17:08,378:INFO:Fitting Model
+2026-02-02 16:17:08,486:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:17:08,486:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:08,582:INFO:_master_model_container: 15
+2026-02-02 16:17:08,582:INFO:_display_container: 3
+2026-02-02 16:17:08,582:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:17:08,582:INFO:compare_models() successfully completed......................................
+2026-02-02 16:17:08,596:INFO:Initializing tune_model()
+2026-02-02 16:17:08,596:INFO:tune_model(estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=3, round=4, n_iter=10, custom_grid=None, optimize=F1, custom_scorer=None, search_library=scikit-learn, search_algorithm=None, early_stopping=False, early_stopping_max_iters=10, choose_better=True, fit_kwargs=None, groups=None, return_tuner=False, verbose=True, tuner_verbose=True, return_train_score=False, kwargs={}, self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>)
+2026-02-02 16:17:08,596:INFO:Checking exceptions
+2026-02-02 16:17:08,614:INFO:Copying training dataset
+2026-02-02 16:17:08,617:INFO:Checking base model
+2026-02-02 16:17:08,617:INFO:Base model : Gradient Boosting Classifier
+2026-02-02 16:17:08,622:INFO:Declaring metric variables
+2026-02-02 16:17:08,625:INFO:Defining Hyperparameters
+2026-02-02 16:17:08,701:INFO:Tuning with n_jobs=-1
+2026-02-02 16:17:08,702:INFO:Initializing RandomizedSearchCV
+2026-02-02 16:17:10,084:INFO:best_params: {'actual_estimator__subsample': 0.95, 'actual_estimator__n_estimators': 80, 'actual_estimator__min_samples_split': 4, 'actual_estimator__min_samples_leaf': 3, 'actual_estimator__min_impurity_decrease': 0.01, 'actual_estimator__max_features': 'sqrt', 'actual_estimator__max_depth': 5, 'actual_estimator__learning_rate': 0.3}
+2026-02-02 16:17:10,085:INFO:Hyperparameter search completed
+2026-02-02 16:17:10,085:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:10,086:INFO:Initializing create_model()
+2026-02-02 16:17:10,086:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000001E9E1440C40>, model_only=True, return_train_score=False, error_score=0.0, kwargs={'subsample': 0.95, 'n_estimators': 80, 'min_samples_split': 4, 'min_samples_leaf': 3, 'min_impurity_decrease': 0.01, 'max_features': 'sqrt', 'max_depth': 5, 'learning_rate': 0.3})
+2026-02-02 16:17:10,086:INFO:Checking exceptions
+2026-02-02 16:17:10,086:INFO:Importing libraries
+2026-02-02 16:17:10,086:INFO:Copying training dataset
+2026-02-02 16:17:10,090:INFO:Defining folds
+2026-02-02 16:17:10,092:INFO:Declaring metric variables
+2026-02-02 16:17:10,095:INFO:Importing untrained model
+2026-02-02 16:17:10,095:INFO:Declaring custom model
+2026-02-02 16:17:10,100:INFO:Gradient Boosting Classifier Imported successfully
+2026-02-02 16:17:10,106:INFO:Starting cross validation
+2026-02-02 16:17:10,107:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:10,275:INFO:Calculating mean and std
+2026-02-02 16:17:10,275:INFO:Creating metrics dataframe
+2026-02-02 16:17:10,280:INFO:Finalizing model
+2026-02-02 16:17:10,390:INFO:Uploading results into container
+2026-02-02 16:17:10,392:INFO:Uploading model into container now
+2026-02-02 16:17:10,392:INFO:_master_model_container: 16
+2026-02-02 16:17:10,392:INFO:_display_container: 4
+2026-02-02 16:17:10,392:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:17:10,392:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:10,457:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:10,457:INFO:choose_better activated
+2026-02-02 16:17:10,466:INFO:SubProcess create_model() called ==================================
+2026-02-02 16:17:10,466:INFO:Initializing create_model()
+2026-02-02 16:17:10,466:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-02-02 16:17:10,466:INFO:Checking exceptions
+2026-02-02 16:17:10,466:INFO:Importing libraries
+2026-02-02 16:17:10,466:INFO:Copying training dataset
+2026-02-02 16:17:10,466:INFO:Defining folds
+2026-02-02 16:17:10,466:INFO:Declaring metric variables
+2026-02-02 16:17:10,466:INFO:Importing untrained model
+2026-02-02 16:17:10,466:INFO:Declaring custom model
+2026-02-02 16:17:10,466:INFO:Gradient Boosting Classifier Imported successfully
+2026-02-02 16:17:10,466:INFO:Starting cross validation
+2026-02-02 16:17:10,466:INFO:Cross validating with StratifiedKFold(n_splits=3, random_state=None, shuffle=False), n_jobs=-1
+2026-02-02 16:17:10,626:INFO:Calculating mean and std
+2026-02-02 16:17:10,626:INFO:Creating metrics dataframe
+2026-02-02 16:17:10,627:INFO:Finalizing model
+2026-02-02 16:17:10,744:INFO:Uploading results into container
+2026-02-02 16:17:10,744:INFO:Uploading model into container now
+2026-02-02 16:17:10,744:INFO:_master_model_container: 17
+2026-02-02 16:17:10,744:INFO:_display_container: 5
+2026-02-02 16:17:10,744:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:17:10,744:INFO:create_model() successfully completed......................................
+2026-02-02 16:17:10,807:INFO:SubProcess create_model() end ==================================
+2026-02-02 16:17:10,814:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=321, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False) result for F1 is 0.7498
+2026-02-02 16:17:10,814:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False) result for F1 is 0.7523
+2026-02-02 16:17:10,815:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False) is best model
+2026-02-02 16:17:10,815:INFO:choose_better completed
+2026-02-02 16:17:10,817:INFO:_master_model_container: 17
+2026-02-02 16:17:10,817:INFO:_display_container: 4
+2026-02-02 16:17:10,817:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2026-02-02 16:17:10,817:INFO:tune_model() successfully completed......................................
+2026-02-02 16:17:10,908:INFO:Initializing evaluate_model()
+2026-02-02 16:17:10,909:INFO:evaluate_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), fold=None, fit_kwargs=None, plot_kwargs=None, feature_name=None, groups=None)
+2026-02-02 16:17:10,917:INFO:Initializing plot_model()
+2026-02-02 16:17:10,917:INFO:plot_model(plot=pipeline, fold=StratifiedKFold(n_splits=3, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.3, loss='log_loss', max_depth=5,
+                           max_features='sqrt', max_leaf_nodes=None,
+                           min_impurity_decrease=0.01, min_samples_leaf=3,
+                           min_samples_split=4, min_weight_fraction_leaf=0.0,
+                           n_estimators=80, n_iter_no_change=None,
+                           random_state=321, subsample=0.95, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E9E14414B0>, system=True)
+2026-02-02 16:17:10,917:INFO:Checking exceptions
+2026-02-02 16:17:10,920:INFO:Preloading libraries
+2026-02-02 16:17:10,924:INFO:Copying training dataset
+2026-02-02 16:17:10,925:INFO:Plot type: pipeline
+2026-02-02 16:17:11,043:INFO:Visual Rendered Successfully
+2026-02-02 16:17:11,108:INFO:plot_model() successfully completed......................................

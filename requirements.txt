@@ -1,0 +1,8 @@
+# Requerimientos generales para DataScience_Proyects
+
+pandas>=1.5.0
+matplotlib>=3.6.0
+numpy>=1.23.0
+seaborn>=0.12.0
+scikit-learn>=1.1.0
+pycaret>=3.0.0
